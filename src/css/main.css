@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* poppins font */
+@font-face {
+    font-family: "poppins";
+    src: url(../../public/fonts/poppins/Poppins-Medium.eot),
+        url(../../public/fonts/poppins/Poppins-Medium.ttf),
+        url(../../public/fonts/poppins/Poppins-Medium.woff),
+        url(../../public/fonts/poppins/Poppins-Medium.woff2);
+}
+
+
+@layer components {
+    .brd {
+        background: linear-gradient(217.37deg, rgba(255, 255, 255, 0.25) 0%, rgba(0, 0, 0, 0.5) 100%),
+            linear-gradient(142.61deg, rgba(255, 255, 255, 0.2) 0%, rgba(0, 0, 0, 0.2) 100%);
+    }
+
+
+    .border-ds {
+        background: linear-gradient(217.3deg, rgba(255, 255, 255, 0.25) 3.47%, rgba(0, 0, 0, 0.5) 100%),
+            linear-gradient(142.61deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.2) 100%);
+    }
+
+    .blur35 {
+        backdrop-filter: blur(20px);
+    }
+
+    .tst {
+        border: 4px solid;
+
+        border-image: linear-gradient(217.3deg, rgba(255, 255, 255, 0.25) 3.47%, rgba(0, 0, 0, 0.5) 100%);
+
+            border-image-slice: 1;
+    }
+
+    .rtol {
+        direction: rtl;
+    }
+
+    .active-page {
+        border-radius: 8px;
+        background-color: #111650;
+    }
+
+    .btn-hover {
+        transition: all 300ms ease-in-out;
+    }
+
+    .btn-hover:hover {
+        color: rgb(154, 153, 153);
+    }
+}
+
+
+@theme {
+    --color-drk: #000005;
+    --breakpoint-ds: 1440px;
+    --font-poppins: poppins;
+}
