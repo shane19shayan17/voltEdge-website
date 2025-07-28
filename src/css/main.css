@@ -22,18 +22,6 @@
             linear-gradient(142.61deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.2) 100%);
     }
 
-    .blur35 {
-        backdrop-filter: blur(20px);
-    }
-
-    .tst {
-        border: 4px solid;
-
-        border-image: linear-gradient(217.3deg, rgba(255, 255, 255, 0.25) 3.47%, rgba(0, 0, 0, 0.5) 100%);
-
-            border-image-slice: 1;
-    }
-
     .rtol {
         direction: rtl;
     }
@@ -43,12 +31,20 @@
         background-color: #111650;
     }
 
+    .avtive-menu{
+        background-color: #00000099;
+    }
+
     .btn-hover {
         transition: all 300ms ease-in-out;
     }
 
     .btn-hover:hover {
         color: rgb(154, 153, 153);
+    }
+
+    .grey-border{
+        @apply border-[#3b3b3b] border-solid border-4;
     }
 }
 
