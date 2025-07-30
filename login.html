@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>voltEdge</title>
+    <title>voltEdge/login-signin</title>
 
     <!-- favicon -->
 
@@ -76,7 +76,7 @@
 
         <!-- background -->
         <div
-            class="bg-[url(../images/signin_background.png)] bg-no-repeat bg-center absolute left-0 top-0 size-full bg-size-[624px] bg-[#8a7b7bcc] z-0      ds:bg-size-[100%]">
+            class="bg-[url(../images/signin_background.png)] bg-no-repeat bg-center bg-fixed absolute left-0 top-0 size-full bg-size-[624px] bg-[#8a7b7bcc] z-0      ds:bg-size-[100%]">
         </div>
 
         <!-- bg layer -->
@@ -89,32 +89,32 @@
             <!-- <div class="absolute left-0 top-0 size-full bg-[#FFFFFF1a] blur35 z-0 rounded-[72px]"></div> -->
             <!-- welcome -->
             <h3
-                class="font-bold text-[40px] leading-[112px] text-white h-[50px] flex items-center justify-center mb-4 font-[ariaVF]    ds:text-[60px]">
+                id="login_title" class="font-bold text-[40px] leading-[112px] text-white h-[50px] flex items-center justify-center mb-4 font-[ariaVF]    ds:text-[60px]">
                 welcome</h3>
             <p class="font-light leading-[140%] text-white ds:text-2xl">please fill below inputs</p>
 
             <!-- form  -->
             <form action="post" class="mt-3 flex flex-col items-center gap-y-5      ds:mt-5">
                 <!-- email -->
-                <input type="email" name="email" placeholder="email"
+                <input type="email" name="email" id="email" placeholder="email"
                     class="px-6 rounded-2xl outline-0 bg-[white] h-[51px] w-[319px]      ds:w-[470px]">
 
                 <!-- pass -->
-                <input type="password" name="password" placeholder="password"
+                <input type="password" name="password" id="password" placeholder="password"
                     class="px-6 rounded-2xl outline-0 bg-[white] h-[51px] w-[319px]      ds:w-[470px]">
 
                 <!-- confirm pass -->
-                <input type="password" name="password-confirm" placeholder="confirm password"
+                <input type="password" name="confirm-password" id="confirm_password" placeholder="confirm password"
                     class="px-6 rounded-2xl outline-0 bg-[white] h-[51px] w-[319px]      ds:w-[470px]">
-                <button type="submit"
-                    class="h-[37px] rounded-lg px-16 bg-[#00537A] w-[301px] font-bold text-[20px] leading-[140%] text-white  font-poppins">sign
-                    in</button>
+                <button type="submit" id="submit"
+                    class="cursor-pointer h-[37px] rounded-lg px-16 bg-[#00537A] w-[301px] font-bold text-[20px] leading-[140%] text-white  font-poppins">sign
+                    up</button>
             </form>
 
             <!-- already have acount -->
             <div class="flex items-center justify-center gap-x-1 font-poppins mt-3 font-medium leading-[140%]">
-                <p class="text-white">already have an acount?</p>
-                <a href="#" class="text-[#00537A]">Login</a>
+                <p id="already" class="text-white">Already have an account?</p>
+                <a id="login" class="text-[#00537A] cursor-pointer">Login</a>
             </div>
         </div>
 
@@ -122,38 +122,150 @@
 
     <!-- footer -->
     <footer
-        class="border-[#3b3b3b] border-solid border-4 rounded-2xl p-2 h-[431px] w-full flex flex-col items-center justify-center">
+        class="grey-border h-[431px] flex items-center justify-center flex-col gap-y-2 p-2 inner-shadow         ds:h-[292px] ds:flex-row ds:justify-evenly ds:flex-wrap">
 
         <!-- logo -->
-        <div class="flex items-center h-[76px] ds:h-[101px]">
-            <!-- volEge logo -->
-            <img src="./src/images/logo.png" alt="voltEdge logo" class="w-[57px] h-[86px] ds:w-[67px] ds:h-[101px]">
-            <!-- voltEdge text -->
-            <h2 class="font-[AriaVF] font-bold text-[32px] ds:text-[40px] leading-[19px] flex items-center gap-x-0">
-                <span class="text-yellow-500">volt</span>
-                <span class="text-[#00537A]">Edge</span>
-            </h2>
+        <div class="text-start">
+            <div class="flex items-center h-[76px] ds:h-[101px]">
+                <!-- volEge logo -->
+                <img src="./src/images/logo.png" alt="voltEdge logo" class="w-[57px] h-[86px] ds:w-[67px] ds:h-[101px]">
+                <!-- voltEdge text -->
+                <h2 class="font-[AriaVF] font-bold text-[32px] ds:text-[40px] leading-[19px] flex items-center gap-x-0">
+                    <span class="text-[#FED300]">volt</span>
+                    <span class="text-[#00537A]">Edge</span>
+                </h2>
+            </div>
+            <p class="text-white hidden ds:block w-[292px]">Our vision is to provide convenience and help increase your
+                sales business.
+            </p>
         </div>
 
-        <!-- information -->
-        <div class="w-full">
+        <!-- social -->
+        <div class="w-full flex items-center justify-between gap-x-4 ds:flex-col-reverse ds:w-[891px] ds:gap-y-6">
 
-            <!-- part 1 -->
-            <div class="px-4 flex items-center justify-between w-full">
+            <!-- contact info -->
+            <div
+                class="w-[194px] h-[175px] flex flex-col items-start justify-start gap-y-2 px-3 ds:w-full ds:h-auto ds:flex-row ds:p-0 ds:justify-around">
 
                 <!-- location -->
                 <div>
-                    <a href="" class="size-full no-underline flex items-center gap-x-4">
+                    <a id="location_link" target="_blank" class="flex items-center gap-4 size-full no-underline">
+
                         <!-- img -->
-                        <img src="" alt="location" class="size-6">
+                        <img src="./src/images/icons/mdi--location.png" alt="location" class="size-6">
+
                         <!-- text -->
-                        <div></div>
+                        <div class=" w-[164px] text-white font-medium leading-[150%] text-[16px]">
+                            <h3>Location</h3>
+                            <h3
+                                class="w-full truncate ds:overflow-visible ds:whitespace-normal ds:text-ellipsis ds:w-[189px]">
+                                Shahid Beheshti University</h3>
+                        </div>
+
                     </a>
                 </div>
+
+                <!-- mail -->
+                <div>
+                    <a id="mail_link" class="flex items-center gap-4 size-full no-underline">
+
+                        <!-- img -->
+                        <img src="./src/images/icons/mail.png" alt="location" class="size-6">
+
+                        <!-- text -->
+                        <div class=" w-[164px] text-white font-medium leading-[150%] text-[16px]">
+                            <h3>Mail</h3>
+                            <h3 id="mail_show"
+                                class="w-full truncate ds:overflow-visible ds:whitespace-normal ds:text-ellipsis ds:w-[189px]">
+                            </h3>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- telephone -->
+                <div>
+                    <a id="tel_link" class="flex items-center gap-4 size-full no-underline">
+
+                        <!-- img -->
+                        <img src="./src/images/icons/call.png" alt="location" class="size-6">
+
+                        <!-- text -->
+                        <div class="text-white font-medium leading-[150%]">
+                            <h3>Tel</h3>
+                            <h3 id="tel_show"></h3>
+                        </div>
+
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- social info -->
+            <div
+                class="h-[175px] flex flex-col justify-center gap-y-2 px-3 py-2 ds:w-full ds:h-auto ds:flex-row ds:p-0 ds:justify-evenly">
+
                 <!-- telegram -->
-                <div></div>
+                <div>
+                    <a id="telegram_link" target="_blank"
+                        class="no-underline flex items-center gap-2 px-2 py-1 size-full">
+
+                        <img src="./src/images/icons/telegram.png" alt="" class="size-[34px] ds:hidden ">
+                        <h3 class="text-white text-xl font-medium leading-[150%]">Telegram</h3>
+
+                    </a>
+                </div>
+
+                <!-- twitter -->
+                <div>
+                    <a class="no-underline flex items-center gap-2 px-2 py-1 size-full">
+
+                        <img src="./src/images/icons/twitter.png" alt="" class="size-[34px] ds:hidden">
+                        <h3 class="text-white text-xl font-medium leading-[150%]">Twitter</h3>
+
+                    </a>
+                </div>
+
+                <!-- instagram -->
+                <div>
+                    <a class="no-underline flex items-center gap-2 px-2 py-1 size-full">
+
+                        <img src="./src/images/icons/instagram.png" alt="" class="size-[34px] ds:hidden">
+                        <h3 class="text-white text-xl font-medium leading-[150%]">Instagram</h3>
+
+                    </a>
+                </div>
+
+                <!-- discord -->
+                <div>
+                    <a
+                        class="hidden ds:flex ds:items-center ds:justify-center text-white text-xl font-medium leading-[150%] px-2 py-1">
+                        Discord
+                    </a>
+                </div>
+
+                <!-- faceboob -->
+                <div>
+                    <a
+                        class="hidden ds:flex ds:items-center ds:justify-center text-white text-xl font-medium leading-[150%] px-2 py-1">
+                        Facebook
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- copy righgt -->
+        <div
+            class="w-full h-[56px] flex items-center justify-center border-t-[1px] border-[#FED300] border-solid text-white text-xl ds:justify-between ds:w-[1320px]">
+            <p>&copy;2025 All rights reserved</p>
+            <div class="text-white hidden ds:flex ds:items-center ds:justify-center ds:text-xl ds:gap-x-12">
+                <p>Privacy & Policy</p>
+                <p>Terms & Condition</p>
             </div>
         </div>
+
     </footer>
 
     <!-- hidden menu -->
@@ -260,6 +372,7 @@
 
     <!-- script -->
     <script src="./src/js/global/global.js" type="module"></script>
+    <script src="./src/js/pages/signin/main-signin.js" type="module"></script>
 </body>
 
 </html>
