@@ -4,14 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>voltEdge/login-signin</title>
+    <title>voltEdge/login</title>
 
-    <link rel="stylesheet" href="./src/css/main.css">
     <!-- favicon -->
 
 
     <!-- css -->
-    <link rel="stylesheet" href="./src/css/main.css"> <!-- link => "./src/css/main.css" -->
+    <link rel="stylesheet" href=""> <!-- link => "./src/css/main.css" -->
 </head>
 
 <body class="m-0 p-0 box-border bg-drk font-[AriaVF] relative">
@@ -26,7 +25,8 @@
             <!-- logo -->
             <div class="flex items-center h-[76px] ds:h-[101px]">
                 <!-- volEge logo -->
-                <img src="./src/images/logo.png" alt="voltEdge logo" class="w-[57px] h-[86px] ds:w-[67px] ds:h-[101px]">
+                <img src="" alt="voltEdge logo" class="w-[57px] h-[86px] ds:w-[67px] ds:h-[101px]">
+                <!-- link => "./src/images/logo.png" -->
                 <!-- voltEdge text -->
                 <h2 class="font-[AriaVF] font-bold text-[32px] ds:text-[40px] leading-[19px] flex items-center gap-x-0">
                     <span class="text-yellow-500">volt</span>
@@ -55,7 +55,8 @@
                                 class="no-underline  cursor-pointer ds:px-5 ds:py-3 ds:font-semibold ds:text-[28px] btn-hover">درباره
                                 ما</a></li>
                         <li><a id="call_link_d"
-                                class="no-underline cursor-pointer  ds:px-5 ds:py-3 ds:font-semibold ds:text-[28px] btn-hover">تماس با
+                                class="no-underline cursor-pointer  ds:px-5 ds:py-3 ds:font-semibold ds:text-[28px] btn-hover">تماس
+                                با
                                 ما</a></li>
                         <li><a id="login_link_d"
                                 class="no-underline  cursor-pointer ds:px-5 ds:py-3 ds:font-semibold ds:text-[28px] btn-hover active-page">ورود/ثبت
@@ -77,7 +78,8 @@
 
         <!-- background -->
         <div
-            class="bg-[url(../images/signin_background.png)] bg-no-repeat bg-center bg-fixed absolute left-0 top-0 size-full bg-size-[624px] bg-[#8a7b7bcc] z-0      ds:bg-size-[100%]">
+            class="bg-[] bg-no-repeat bg-center bg-fixed absolute left-0 top-0 size-full bg-size-[624px] bg-[#8a7b7bcc] z-0      ds:bg-size-[100%]">
+            <!-- link to bg-[] this = > url(../images/signin_background.png) -->
         </div>
 
         <!-- bg layer -->
@@ -89,8 +91,8 @@
 
             <!-- <div class="absolute left-0 top-0 size-full bg-[#FFFFFF1a] blur35 z-0 rounded-[72px]"></div> -->
             <!-- welcome -->
-            <h3
-                id="login_title" class="font-bold text-[40px] leading-[112px] text-white h-[50px] flex items-center justify-center mb-4 font-[ariaVF]    ds:text-[60px]">
+            <h3 id="login_title"
+                class="font-bold text-[40px] leading-[112px] text-white h-[50px] flex items-center justify-center mb-4 font-[ariaVF]    ds:text-[60px]">
                 welcome</h3>
             <p class="font-light leading-[140%] text-white ds:text-2xl">please fill below inputs</p>
 
@@ -104,18 +106,14 @@
                 <input type="password" name="password" id="password" placeholder="password"
                     class="px-6 rounded-2xl outline-0 bg-[white] h-[51px] w-[319px]      ds:w-[470px]">
 
-                <!-- confirm pass -->
-                <input type="password" name="confirm-password" id="confirm_password" placeholder="confirm password"
-                    class="px-6 rounded-2xl outline-0 bg-[white] h-[51px] w-[319px]      ds:w-[470px]">
                 <button type="submit" id="submit"
-                    class="cursor-pointer h-[37px] rounded-lg px-16 bg-[#00537A] w-[301px] font-bold text-[20px] leading-[140%] text-white  font-poppins">sign
-                    up</button>
+                    class="cursor-pointer h-[37px] rounded-lg px-16 bg-[#00537A] w-[301px] font-bold text-[20px] leading-[140%] text-white  font-poppins">login</button>
             </form>
 
             <!-- already have acount -->
             <div class="flex items-center justify-center gap-x-1 font-poppins mt-3 font-medium leading-[140%]">
-                <p id="already" class="text-white">Already have an account?</p>
-                <a id="login" class="text-[#00537A] cursor-pointer">Login</a>
+                <p id="already" class="text-white">Don't have any account?</p>
+                <a id="login" class="text-[#00537A] cursor-pointer">Sign up</a>
             </div>
         </div>
 
@@ -129,7 +127,8 @@
         <div class="text-start">
             <div class="flex items-center h-[76px] ds:h-[101px]">
                 <!-- volEge logo -->
-                <img src="./src/images/logo.png" alt="voltEdge logo" class="w-[57px] h-[86px] ds:w-[67px] ds:h-[101px]">
+                <img src="" alt="voltEdge logo" class="w-[57px] h-[86px] ds:w-[67px] ds:h-[101px]">
+                <!-- link => "./src/images/logo.png" -->
                 <!-- voltEdge text -->
                 <h2 class="font-[AriaVF] font-bold text-[32px] ds:text-[40px] leading-[19px] flex items-center gap-x-0">
                     <span class="text-[#FED300]">volt</span>
@@ -279,7 +278,7 @@
 
             <!-- arrow right  -->
             <div id="backToMenu" class="size-auto">
-                <img src="./src/images/icons/arrow-right-40.png" alt="arrow-right">
+                <img src="" alt="arrow-right"> <!-- link => "./src/images/icons/arrow-right-40.png" -->
             </div>
 
             <!-- personal information -->
@@ -289,7 +288,7 @@
                 <div
                     class="rounded-full size-20 border-[3px] border-white border-solid flex items-center justify-center">
                     <div class="size-[46px] rounded-full bg-white flex items-center justify-center pb-2.5">
-                        <img src="./src/images/icons/person.png" alt="person">
+                        <img src="" alt="person"> <!-- link => "./src/images/icons/person.png" -->
                     </div>
                 </div>
 
@@ -372,8 +371,8 @@
 
 
     <!-- script -->
-    <script src="./src/js/global/global.js" type="module"></script>
-    <script src="./src/js/pages/signin/main-signin.js" type="module"></script>
+    <script src="" type="module"></script> <!-- link => "./src/js/global/global.js" -->
+    <script src="" type="module"></script> <!-- link => "./src/js/pages/signin/main-signin.js" -->
 </body>
 
 </html>
