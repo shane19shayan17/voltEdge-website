@@ -54,6 +54,10 @@
     .blue-gradient{
         @apply bg-gradient-to-b from-[black] to-[#111750] ;
     }
+
+    .active-drop-down{
+        background-color: #111650 !important;
+    }
 }
 
 
